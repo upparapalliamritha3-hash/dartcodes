@@ -1,0 +1,128 @@
+Q1. wadprog create class circle:
+1.private var: radius of type double,initialised at 0.
+2.default const= initialised_ radius to 1.0 when circle object is created.
+property setter:
+-define setter named rsetter to assign values to _radius.
+-setter should only allow non-negative values.
+- if -ve values is supplied display warnng message.
+4. display method() function:
+- create circle object.
+use setter to assign value to radius.
+-call display() to show values.
+
+Q2. class named student:
+1. private variable: string name and int marks.
+2. property setter: 
+- define setter named msetter to assign values to _marks.
+-setter must only allow values betweeen 0-100.
+- if invalid value is supplied, display message: "invalid marks. marks must be between 0-100."
+3. display method:
+-define method display() to print student name and marks.
+4. main()
+-create student object.
+-assign value to marks using the setter.
+- call the display() function.
+
+Q. encapsulation,getters/setters.
+class employee with secure pay rate and calculated yearly salary.
+1. encapssulation: define private fields for _name(string) and _hourlyrate(double).
+2. constructor: implement constructor that needs name and hourlyrate to be initialised.
+3. setter with validation: implement an explicit set method for hourly rate.
+   This setter must validate that the rate is non-negative. if a negative rate is supplied, set the rate to $0.00 
+   and print a warning.
+4. computed getter: implement a computed getter named yearlysalary that calculates yearly pay based 
+   on a fixed 2080 working hours per year (yearlysalary =2080* _hourlyrate).
+
+Q. demonstrate inheritance using following :
+class person with following members:
+-variables: name(string), age(int)
+method displayperson() to display name and age.
+
+createanother classs student which inherits ffrom person class :
+variables: string(course)
+method displaystudent(); to display student details including inherited data. don't use constructors in program.
+in the main():
+create object of class.
+assign values to all variables.
+call appropriate method to display details.
+
+Q. derive class doctor from person with 
+variable specialisation(string), hospiname(string)
+-method: displaydoctor() to display name, age(from derived class) and specialisation, hospiname.
+in the main():
+read values for name, age, course, specialisation, hospiname
+create a student object, and doctor object.
+display student and doctor information separately.
+
+Q. method overriding using following specifications:
+1. class bank() has method getInterestRate() that returns interest rate of 5%.
+2. subclass savingsbank() that inherits from class bank()
+3. savingsbank() must include - override the getInterestRate() method to return a different interest rate by 7%
+4. main() must have: 
+  create and object of savingsbank class
+  call getInterestRate()
+  display interest rate to show 
+
+Q. create an abstarct class vehicle() with an abstract method showbrand()
+derive class car() from vehicle() and override the abstract method showbrand().
+in void main():
+create object of car and invoke showbrand().
+
+Q. abstract base class : define abstract class named vehicle. it must have properties like string make, string model. it must have abstarctmthd.
+ startEngine() and a concrete method displayinfo().
+-derived class: create class Motorcycle that extends vehicle. it should have an additional property hasSidecar(bool). 
+ Overridde startEngine() to print a message specific to motorcycle.
+-create obejct of a car and motorcycle and invoke the methods.
+
+Q. define an abstract class employee with:
+-a string name property.
+-abstract method double calculatesalary()
+2. create 2 classes fulltimeemployee and parttimeemployee that extends employee:
+- fulltimeemployee should've double basicsalary.
+-parttimeemployee should've double hrsworked and double hrlyrate.
+3. override the calculatesalary() method in both classes:
+-fulltimeemployee, salary= basicsalary+ bonus;
+-parttimeemployee, salary= hrsworked* hrlypay;
+4. in void main()
+- create a fulltimeemployee named "alice" with basicsalary=50000 and bonus= 10000.
+- create parttimeemployee named "bob
+ who worked 120 hrs for Rs300/hr
+
+Q.Convert a string value to an integer. use try catchto handle invalid input.
+
+Q.write a dart program to access an invalid list index use try-catch.
+
+Q. write dart prog that has following tasks:
+1.ordering tea
+2.tea getting prepared.
+3.tea is ready
+4.recieve the order
+
+Q. create a async function that computes l*b display the output after a delay of 5 seconds
+
+Q. convert the single stream program of displaying the messages 
+
+Q. Create broadcast stream using StreamController.(important que)
+Add two listeners:
+Listener A: mobile user recieved: <news>
+Listener B: web user recieved: <news>
+send 3 news messages.
+Q. system logs a number in 2 different ways:
+requirements:
+- Create broadcast stream of integers.
+- listener 1: prints number.
+- listener 2: prints square of the number.
+send values: 1,2,3.
+
+Q. IoT based weather monitoring system, a temprature sensor sends live temp readings
+   every few seconds. same readings must be displayed simultaneously on a control room screen &
+   mobile monitoring app. use broadcaststream that sends temprature updates to 2 listeners representing
+   the control room & mobile app.
+
+Q. music stream app notifies multiple devices when new song is released.
+ - create 
+
+Q. create stream that produces no.s repeatedly by emitting one no. every second. read only the 1st 3 values 
+   & print each value as it arrives. send the values to 3 listeners.
+
+

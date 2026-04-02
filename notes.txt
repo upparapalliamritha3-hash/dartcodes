@@ -1,0 +1,166 @@
+short hand method to write constructor..
+class_name(this.name, this.id, this.accno, this.balance);
+
+->parameterised constructors - user gives values
+->named constructors - overloading
+
+To define a field as private variable, prefix it's name with an underscore '_' in dart, 
+the privacy of a variable is at library lvl rather than class lvl. 
+To prevent other functions from accessing the private fields of a class u need to create a new library and place the class in it.
+
+#Getter & Setter.
+setter is used to set the value of a property. mostly, it's used to update a private property's values (variable).
+Setter starts with the void keyword followed by the 'set' keyword. 
+It takes a parameter that u can assign to the private field.
+setters are mostly used for validation.
+
+Getter: special method used to get(read )value of variable instaed of calling a function like:
+obj.getValue();
+computed property: it is a getter that:
+-does calculation.
+-doesn't store data.
+-returns calculated value.
+computes the value when called.
+
+Inheritance(code reuse): allows one class to use properties of another class. uses keyword "extends".
+
+method overriding: same method written at many places and is applicable in inheritance only.
+purpose:
+-modify/extend parent class behaiviour 
+-enable different objects respond diff. to same method call.
+-support real-world modeling.
+-improve flexibity & scalability 
+
+"super" keyword: refers to parent clas through the object of child class.
+- refers to parent class
+- calls methods of superkeyword.
+- accesses parent class variables.
+- used to extend parent behaiviour.
+
+Abstract class: is defined class that contains one/more abstract methods.(method without implementation i.e without method body)
+-class containg an abstractmethod must be declared abstarct.
+-An abstract class may contain both abstract and concrete methods.
+-delcaration: class can be declared abstract by using 'abstract' keyword.
+-initialisation: cannot be initialised.
+-inheritence: can be extended, but any subclass must implement all abstract methods.
+characteristics:
+-canot have objects for abstract class.
+-can have: variables(fields), constructors, abstract methods, non-abstract methods(concrete), 
+-used mainly in inheritance.
+
+4/2/26
+Interface: it is like a class but not a class.
+-It specifies set of method signatures (mthd names, parameters, return types) that class must implement
+-contains only method delcaration.
+-no method implementation.
+-classes that use the interface must implement all its methods.
+- no keyword such as 'interface'.
+
+'implements' keyword:
+
+Exception handling: error that occurs within the program.
+-every built-inn Exception in dart comes under a pre-defined class named Exception. 
+ To prevent the program from execcption, we make use of try/on/catch block in dart
+ -always put codes inside try block in any programs 
+syntax:
+try{
+    //body of code
+    whatever problems in code
+}
+on exception1{
+    //body of code
+    
+}
+catch {
+    //body of code
+    recieve the error and give a warning message
+}
+finally{
+    //body of code
+}
+throw{
+    //body of code
+}
+
+Asynchronous Programming:way of writing code that allows a program to do multiple tasks at the same time.
+Time consuming operations like fetching data from tge internet, writitng to databasee, reading from file, and downloading a file can be 
+performed 
+
+keywords for Asynchronous prog:
+future, async, await, Streams(advanced).
+
+Async functions: have 'async' keyword in their function signature right after parameter list.
+void main(){
+    async{
+        print("this is dart async block");
+    }
+}
+
+Await expression: allows to write async code in a more readable, synchronous like manner while not blocking the excecution.
+works only inside async function. its an async computation and is expected to evaluate to a future.
+note: if we r going to use await, make sure that both the caller 
+function and any functions you call within that function all use the async modifier.
+void main(){
+    await hello();
+    print("all tasks completed);
+}
+
+future: object represents result of Asynchronous operation that produces a result of type T. it represents a computation that completes Asynchronously.
+syntax:
+ Future<Type> function_name(){
+    //Asynchronous task
+ }
+Future<string> fetchmess(){
+    return Future.value("hi);
+}
+Future.delayed: to finish a particular task, creates Future that waits for a given duration and then excecutes code or returns a value.
+syntax: Future.delayed(Duration duration,[computation()])
+
+16/2/26
+Broadcast stream:
+allows multiple multiple listeners to 
+
+syntax:
+StreamController<datatype>.broadcast();
+
+
+Manipulating Stream
+-means transforming, 
+stream manipulation methods: 
+1.map()-> transformingeach data event into a new value. used when u need to modify or convert stream data.
+
+Q. wdp..to create Stream<double> named priceStream containing the values: 100.0,250.0, 400.0,150.0 
+use map() function to add 18% VAT to each price.
+prints the original and final price.
+
+architecture of the flutter app:
+
+
+                                    floatingactionbutton->icon
+                                    |
+myapp-> materialapp->myhomepage->scaffold->appbar->text
+                                    |
+                                    center->column->text 
+
+scaffold widget-> provides fundamental visual layout structure for material design application.
+-blueprint for a ascreen->offers slots for common UI elemnetslike app bars,main body content, floating action buttons
+
+Image widget: used to display imgs from various sources,including local assets,internet,device files, and memory byte buffers.
+offers several constructors and properties to control how imgs r loaded nd rendered.
+specific constructorsused:
+Image.asset(): used for imgs bundled with ur app(static imgs)
+Image.network(): imgs fetched from URL on internet.simplifies loading dynamic content from online sources.
+Image.file(): imgs from file on local device storage. might require platform permissions.
+Image.memory(): imgs from Uint8list byte buffer in memory.
+
+container widget: combines painting,positioning,sizing of the childwidgets.
+-it is also a class to store 1 or more widgets &positioning them on the screen according to our needs.
+-allows many attributes to the user for decorating its child widget such as using margin to separate containerwith othercontents.
+-box model widget-> used for padding,margin,size,color, decorating.
+
+Box widget: row is a layout widget to display its child widgets in horizontal array.
+-row widget has 2 hidden axes: main & cross.
+-main axis is from left-right while cross axis is from top-bottom.
+
+Row widget:fundamental layout widget that arranges its children in a horizontal way.
+
